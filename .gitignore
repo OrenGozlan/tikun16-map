@@ -2,3 +2,4 @@ tools/.venv/
 tools/.cache/
 .playwright-mcp/
 tools/enrich.json
+tools/__pycache__/
